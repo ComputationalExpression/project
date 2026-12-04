@@ -30,6 +30,6 @@ testing; and brainstorming. Copilot Chat is a partner for ideas and a tutor, not
 
 ## Why
 
-At the code review, the student traces and explains their own code on a whiteboard, and the
+At the code review, the student traces and explains their own code, and the
 reflection in `docs/report.md` asks how they used AI. Code they did not write is practice they did
 not get.

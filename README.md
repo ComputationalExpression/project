@@ -57,7 +57,7 @@ practices and Python language fundamentals.
 |Monday, November 16 |The project is released. Please start thinking about ideas, and form a team if you would like one |
 |Monday, November 23 |You pitch your idea. Before class, please write the first four sections of `docs/report.md`: the idea, the team, the hardware, and the classes |
 |November 23 to December 7 |You build the project on branches, merging each part through a pull request |
-|Friday, December 4 |Your code review, with a whiteboard, at the lab session |
+|Friday, December 4 |Your code review at the lab session |
 |Monday, December 7, 9:00am |The project is due on `main`, and the demo fair begins |
 
 ## Requirements
@@ -170,7 +170,7 @@ After the pitch, you write the last two:
 6. **Reflection**: at least 300 words on your challenges, how you used AI, and an ethical question
    about your project
 
-At the code review, you will draw your class diagram on the whiteboard.
+At the code review, you will walk through your class diagram.
 
 ## Getting started
 
@@ -208,15 +208,15 @@ pitch you hear. To open one, go to the repository's **Issues** tab, click **New 
 
 Your code review is at the lab session on Friday, December 4, with a Technical Leader or the
 instructor. It is a conversation about your code, and you do not need to run the project for it.
-You will draw your class diagram on the whiteboard and answer questions about the code you wrote.
+You will walk through your classes and answer questions about the code you wrote.
 In a team, each person has their own review, about the files they wrote. The reviewer opens a
 **Code Review** issue on your repository. The questions differ from student to student, so please
 be ready to:
 
 * **Classes and objects**: explain what each of your classes remembers and does, and how `main.py`
   connects them
-* **Methods and self**: trace one of your methods on the whiteboard, with the value of each
-  attribute before and after
+* **Methods and self**: trace one of your methods, with the value of each attribute before
+  and after
 * **Data**: explain what your list and dictionary hold, and trace a loop over one of them
 * **Decisions**: explain one of your `if` statements, and what happens at its edge, such as a
   reading exactly at a dividing value
@@ -241,7 +241,7 @@ The project is worth **18 points**.
 |:----------|:-------|:-----------------|
 | Pitch | 2 | The first four sections of `docs/report.md` written before the pitch (1), and your pitch with the Pitch Feedback issues you opened for classmates (1) |
 | Program | 8 | The 15 checks below, as a fraction of 4 points; code quality in the files you wrote: descriptive names, clear organization and useful comments (2); the first five sections of `docs/report.md` complete and matching the code (1); the reflection (1) |
-| Code review | 5 | One point for each of the five topics above, answered about your own code on the whiteboard |
+| Code review | 5 | One point for each of the five topics above, answered about your own code |
 | Demo fair | 3 | The project running on the board at your station (1), your explanation of how it works (1), and your feedback sheets for classmates' projects (1) |
 | **Total** | **18** | |
 
@@ -298,8 +298,8 @@ On this project, you may use AI in three ways:
 * **Brainstorming**: talking through ideas, features, parts and a class plan in Copilot Chat
 
 Copilot Chat does not write code for you in this repository, and code written for you by any other
-AI tool is not allowed. At the code review, you trace and explain your own code on the
-whiteboard. Please describe in the reflection which tools you used, what you asked them, and which
+AI tool is not allowed. At the code review, you trace and explain your own code.
+Please describe in the reflection which tools you used, what you asked them, and which
 parts of your code they helped with.
 
 ## Submitting

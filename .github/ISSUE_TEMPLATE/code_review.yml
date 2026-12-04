@@ -6,7 +6,7 @@ body:
     attributes:
       value: |
         In a team, each person has their own review about the files they wrote, so open one issue per
-        person. Fill it out with the student present and a sheet of paper for drawing and tracing. The review is
+        person. Fill it out with the student present. The review is
         questions about the reviewee's code, not a demo: the project runs on the board at the demo fair.
         Leave a box unchecked when the answer does not show the understanding described.
   - type: input
@@ -33,17 +33,17 @@ body:
   - type: markdown
     attributes:
       value: |
-        Start by asking the reviewee to sketch their classes on paper. **Ask one question per concept below, in your
-        own words, about the reviewee's own code**, and have them write the answer on paper where the
-        question asks for a trace. Vary the question from student to student: the concept stays the
+        Start by asking the reviewee to walk you through their classes. **Ask one question per concept below, in your
+        own words, about the reviewee's own code**, and have them trace through their code step by
+        step where the question asks for a trace. Vary the question from student to student: the concept stays the
         same, the question does not.
 
         **Classes and objects**
-        - Draw your classes and `main.py`. What does each class remember, and what does it do?
+        - Describe your classes and `main.py`. What does each class remember, and what does it do?
         - Which object does `main.py` give to another object, and why?
 
         **Methods and self**
-        - Trace one method on paper, with each attribute before and after the call.
+        - Trace one method, with each attribute before and after the call.
         - Pick a method that calls another method with `self`. What is `self` when it runs?
 
         **Data**
@@ -62,8 +62,8 @@ body:
       label: Code walkthrough
       description: One point each. Check it when the reviewee's answer showed the understanding described.
       options:
-        - label: "Classes and objects: the reviewee can draw their classes and explain what each remembers and does, and how main.py connects them"
-        - label: "Methods and self: the reviewee can trace one of their methods on paper, with the attributes before and after"
+        - label: "Classes and objects: the reviewee can describe their classes and explain what each remembers and does, and how main.py connects them"
+        - label: "Methods and self: the reviewee can trace one of their methods, with the attributes before and after"
         - label: "Data: the reviewee can explain what their list and dictionary hold and trace a loop over one of them"
         - label: "Decisions: the reviewee can explain one of their if statements, including a value at its edge"
         - label: "Hardware: the reviewee can explain how their code reads its input and controls its output"
