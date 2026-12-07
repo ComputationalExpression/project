@@ -1,0 +1,48 @@
+name: Demo Evaluation
+description: The demo fair evaluation of one project station, filled in by a Technical Leader (TL) or the course instructor.
+title: "Demo Evaluation: Final Project"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please open one issue for each station you evaluate, while you watch the demo. In a team, each
+        person speaks, so check the explanation box only when every person explained their part.
+        Leave a box unchecked when the demo does not show what it describes.
+  - type: input
+    attributes:
+      label: Evaluator
+      description: The GitHub username of the TL or instructor evaluating this demo
+      placeholder: your-github-username
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Presenters
+      description: The GitHub usernames of the students who presented at this station
+      placeholder: their-github-username, teammate-github-username
+    validations:
+      required: true
+  - type: checkboxes
+    attributes:
+      label: Demo
+      description: One point each. Check it when the demo showed what is described.
+      options:
+        - label: "Running: the project runs on the board at the station, reading its input and controlling its output"
+        - label: "Explanation: each presenter explained what the project does and how their part of the code works"
+  - type: textarea
+    attributes:
+      label: Notes on each presenter
+      description: Please name any presenter who did not explain their part, and say what was missing
+    validations:
+      required: false
+  - type: textarea
+    attributes:
+      label: Feedback for the team
+      description: At least one thing done well and one suggestion
+      value: |
+        #### Done well
+        1.
+        #### Suggestion
+        1.
+    validations:
+      required: true
