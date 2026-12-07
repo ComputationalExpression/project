@@ -1,6 +1,6 @@
 # Project Report
 
-Please replace each TODO marker below with your writing, and delete the marker itself. Write the
+Please replace each placeholder marker below with your writing, and delete the marker itself. Write the
 first four sections before the pitch on Monday, November 23, and keep them up to date as the project
 changes. Write the last two sections after the pitch.
 

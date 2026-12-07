@@ -73,10 +73,7 @@
   options:
     command: uv run pytest tests/test_project.py::test_the_reflection_has_300_words
 
-- docs/report.md:
-  - description: "[REPORT] No TODO markers remain in docs/report.md: replace each one with your writing, then delete it"
-    check: MatchFileFragment
-    options:
-      fragment: TODO
-      count: 0
-      exact: true
+- description: "[REPORT] No TODO markers remain in docs/report.md: replace each one with your writing, then delete it"
+  check: ExecuteCommand
+  options:
+    command: uv run python -c "import sys; t = open('docs/report.md', encoding='utf-8').read(); sys.exit(t.replace('each TODO marker', '').count('TODO'))"
